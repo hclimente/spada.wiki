@@ -1,0 +1,1 @@
+spada works on annotation files. You can either generate it yourself, or get it from this list.
