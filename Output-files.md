@@ -17,10 +17,10 @@ spada provides a overview of the switches in the file `switches_spada.tsv`. It i
 
 ## Pfam and ProSite features
 
-- Experiment: see [above](#switches).
-- GeneId: see [above](#switches).
-- Control_transcript: see [above](#switches).
-- Case_transcript: see [above](#switches).
+- Experiment: see [above](#overview-of-the-switches).
+- GeneId: see [above](#overview-of-the-switches).
+- Control_transcript: see [above](#overview-of-the-switches).
+- Case_transcript: see [above](#overview-of-the-switches).
 - Feature_type
 - Feature
 - What
@@ -38,10 +38,10 @@ spada provides a overview of the switches in the file `switches_spada.tsv`. It i
 
 ## Protein-protein interactions
 
-- Experiment: see [above](#switches).
-- GeneId: see [above](#switches).
-- Control_transcript: see [above](#switches).
-- Case_transcript: see [above](#switches).
+- Experiment: see [above](#overview-of-the-switches).
+- GeneId: see [above](#overview-of-the-switches).
+- Control_transcript: see [above](#overview-of-the-switches).
+- Case_transcript: see [above](#overview-of-the-switches).
 - Other_gene
 - Other_symbol
 - Other_transcript
@@ -61,8 +61,8 @@ spada provides a overview of the switches in the file `switches_spada.tsv`. It i
 
 spada provides an overlook of the proteome in the controls. It takes the most expressed transcript in a gene as representative of the contribution of that gene to the proteome. spada only considers those transcripts under those above the specified minimum expression. Then, it lists information about the features on those transcripts. This provides information about which, genes, transcripts and protein features are expressed. This information is provided by `spada summary`.
 
-- Experiment: see [above](#switches).
-- GeneId: see [above](#switches).
+- Experiment: see [above](#overview-of-the-switches).
+- GeneId: see [above](#overview-of-the-switches).
 - Transcript: transcript identifier of the most expressed transcript for this gene (e.g. ENST00000619485.4).
 - Expression
 - Feature_type
